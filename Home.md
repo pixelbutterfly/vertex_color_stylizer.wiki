@@ -2,8 +2,26 @@ Welcome to the vertex_color_stylizer wiki!
 
 Vertex Color Stylizer is a small set of utility functions for Blender 3.5 and later.
 
-Add Noise (soft)
+## Add Noise (soft)
 
--adds per vertex noise to the active color attributes of the selected meshes.
+Adds per-vertex noise to the active color attribute of the selected meshes.
 
-Add Nosie (hard)
+![](https://github.com/pixelbutterfly/vertex_color_stylizer/blob/main/images/vertex_color_add_soft_noise.png)
+
+## Add Noise (hard)
+
+Adds per-corner noise.
+
+![](https://github.com/pixelbutterfly/vertex_color_stylizer/blob/main/images/vertex_color_add_hard_noise.png)
+
+## Harden Colors
+
+Averages out the vertex colors per face, giving a hard-edged look to your colors.
+
+![](https://github.com/pixelbutterfly/vertex_color_stylizer/blob/main/images/vertex_color_harden.png)
+
+## Stylize Colors
+
+Same as 'Harden Colors' but also adds some random color variation.
+
+![](https://github.com/pixelbutterfly/vertex_color_stylizer/blob/main/images/vertex_color_stylize.png)
