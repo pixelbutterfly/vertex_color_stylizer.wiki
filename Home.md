@@ -28,7 +28,7 @@ Same as 'Harden Colors' but also adds some random color variation.
 
 # Installation
 
-* Get the latest vertexColorStylizer.py release in: https://github.com/pizelbutterfly/vertex_color_stylizer
+* Get the latest vertexColorStylizer.py release in: https://github.com/pixelbutterfly/vertex_color_stylizer
 * start Blender and open the user preferences
 * switch to the Add-ons tab and click the Install Add-on from file... button at the bottom
 * locate the downloaded vertexColorStylizer.py file and double-click it
